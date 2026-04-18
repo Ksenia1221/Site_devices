@@ -1,0 +1,307 @@
+body {
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+  /*background-color: aquamarine;*/
+}
+
+.logo {
+  width: 210px;
+  height: 60px;
+  margin-top: 8px;
+}
+
+.search_stroka {
+  width: 580px;
+  height: 40px;
+  border: 1px solid rgb(116, 116, 116);
+  border-radius: 13px;
+  margin-top: 25px;
+  margin-left: 10px;
+}
+
+.header-container {
+  display: flex;
+}
+
+.header-nav ul {
+  display: flex;
+  margin-top: 45px;
+  margin-left: 10px;
+}
+
+.header-nav li {
+  margin-left: 20px;
+}
+
+.header-nav li:hover{
+  color: #9772ee;
+}
+
+.icons {
+  position: relative;
+  bottom: 40px;
+  left: 90px;
+}
+
+.icons .icon2 {
+  position: relative;
+  left: 90px;
+  bottom: 5px;
+}
+
+.icon3 {
+  position: relative;
+  left: 160px;
+  bottom: 5px;
+}
+
+.slider {
+  width: 1180px;
+  height: 350px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.slides {
+  width: 500%;
+  height: 500px;
+  display: flex;
+}
+
+.slides input {
+  display: none;
+}
+
+.slide {
+  width: 20%;
+  transition: 2s;
+}
+
+.slide img {
+  width: 1180px;
+  height: 350px;
+}
+
+.navigation-manual {
+  position: absolute;
+  width: 800px;
+  margin-top: -190px;
+  margin-left: 180px;
+  display: flex;
+  justify-content: center;
+}
+
+.manual-btn {
+  border: 2px solid #9772ee;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 1s;
+}
+
+.manual-btn:not(:last-child) {
+  margin-right: 40px;
+}
+
+.manual-btn:hover {
+  background: #9772ee;
+}
+
+#radio1:checked ~ .first {
+  margin-left: 0;
+}
+
+#radio2:checked ~ .first {
+  margin-left: -20%;
+}
+
+#radio3:checked ~ .first {
+  margin-left: -40%;
+}
+
+#radio4:checked ~ .first {
+  margin-left: -60%;
+}
+
+.navigation-auto {
+  position: absolute;
+  display: flex;
+  width: 800px;
+  justify-content: center;
+  margin-top: 310px;
+  margin-left: 180px;
+}
+
+.navigation-auto div {
+  border: 2px solid #9772ee;
+  padding: 5px;
+  border-radius: 10px;
+  transition: 1s;
+}
+
+.navigation-auto div:not(:last-child) {
+  margin-right: 40px;
+}
+
+#radio1:checked ~ .navigation-auto .auto-btn1 {
+  background-color: #9772ee;
+}
+#radio2:checked ~ .navigation-auto .auto-btn2 {
+  background-color: #9772ee;
+}
+#radio3:checked ~ .navigation-auto .auto-btn3 {
+  background-color: #9772ee;
+}
+#radio4:checked ~ .navigation-auto .auto-btn4 {
+  background-color: #9772ee;
+}
+
+.container_stuff {
+  display: flex;
+}
+
+.stuff_stuff {
+  width: 1200px;
+  height: 500px;
+}
+
+.stuff_text h1 {
+  margin-top: 80px;
+  font-size: 25px;
+}
+
+.stuff1 {
+  width: 200px;
+  height: 250px;
+  /*background-color: #e21f5d;*/
+}
+
+.acer {
+  width: 150px;
+  height: 120px;
+  margin-left: 24px;
+}
+
+.stuff_price {
+  font-size: 25px;
+}
+
+.btn1_1 {
+  display: flex;
+  margin-top: -35px;
+}
+
+.btn1 {
+  text-decoration: none;
+  background-color: #b19ce2;
+  border-radius: 12px;
+  width: 60px;
+  height: 40px;
+  margin-left: 130px;
+}
+.btn1:hover {
+  background: rgb(226, 214, 240);
+}
+.phone {
+  width: 100px;
+  height: 120px;
+  margin-left: 33px;
+}
+
+.container_flex {
+  display: flex;
+  flex-wrap: wrap;
+  height: 600px;
+  gap: 100px;
+  margin-top: 60px;
+  /*background-color: #19e74c;*/
+}
+
+.camera {
+  margin-top: 15px;
+  margin-left: 20px;
+  width: 130px;
+  height: 100px;
+}
+
+.camera_price {
+  margin-top: 45px;
+  font-size: 25px;
+}
+
+.playstation {
+  height: 140px;
+  width: 90px;
+  margin-left: 50px;
+  margin-top: -15px;
+}
+
+.playstation_price {
+  font-size: 25px;
+  margin-top: 35px;
+}
+
+.brends_text h1 {
+  margin-top: 340px;
+  font-size: 25px;
+}
+
+.apple {
+  height: 90px;
+  width: 100px;
+}
+
+.logos {
+  height: 130px;
+  width: 140px;
+}
+
+.container_flex1 {
+  display: flex;
+  gap: 70px;
+  margin-top: 70px;
+}
+
+.sams {
+  height: 100px;
+  width: 140px;
+  margin-top: 15px;
+}
+
+.foter {
+  height: 300px;
+  width: max;
+  background-color: rgb(212, 215, 231);
+}
+
+.stuff_stuff1{
+  width: 1200px;
+  height: 400px;
+}
+.foter_text{
+  max-width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+.foter_text h1{
+  font-size: 25px;
+  padding-top: 50px;
+}
+
+.icons_footer img{
+  width: 35px;
+  height: max;
+  padding-top: 70px;
+}
+
+.foter_text p{
+  font-size: 15px;
+  padding-top: 20px;
+}
